@@ -11,8 +11,8 @@ export default function IntentPage({ params }: { params: { slug: IntentKey } }) 
   return (
     <main className="container py-12">
       <h1 className="text-4xl font-bold">{intent.title}</h1>
-      <p className="mt-2 max-w-2xl text-slate-700">{intent.description}</p>
-      <div className="surface mt-6 rounded-2xl p-4">
+      <p className="mt-2 max-w-2xl text-slate-600">{intent.description}</p>
+      <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-4">
         <p className="font-semibold">Suggested filters</p>
         <div className="mt-2 flex flex-wrap gap-2 text-sm">
           <span className="badge">Top rated</span>

@@ -39,16 +39,16 @@ export default function DeckDetail({ params }: { params: { slug: string } }) {
       <div className="grid gap-8 lg:grid-cols-2">
         <div className="h-96 rounded-3xl bg-cover bg-center shadow-soft" style={{ backgroundImage: `url(${deck.image})` }} />
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wide text-violet-700">Premium Deck</p>
+          <p className="text-sm font-semibold uppercase tracking-wide text-accent">Premium Deck</p>
           <h1 className="mt-2 text-4xl font-bold">{deck.title}</h1>
-          <p className="mt-2 text-slate-700">By <Link className="font-semibold text-violet-700" href={`/creators/${creator?.slug}`}>{creator?.name}</Link></p>
+          <p className="mt-2 text-slate-600">By <Link className="font-semibold text-accent" href={`/creators/${creator?.slug}`}>{creator?.name}</Link></p>
           <p className="mt-4 text-2xl font-bold">{deck.price === 0 ? 'Free' : `$${deck.price}`}</p>
           <p className="mt-2 text-sm text-slate-600">⭐ {deck.rating} ({deck.reviews} reviews)</p>
           <div className="mt-6 flex flex-wrap gap-2">{deck.tags.map((tag) => <span className="badge" key={tag}>{tag}</span>)}</div>
           <div className="mt-8 space-y-3">
-            <a href="#" className="cta-gradient block w-full rounded-xl px-5 py-3 text-center font-semibold text-white shadow-lg shadow-violet-500/30">Download App to Unlock</a>
-            <a href="#" className="block w-full rounded-xl border border-violet-200 bg-violet-50 px-5 py-3 text-center font-semibold text-violet-800">Email me this deck link</a>
-            <a href="#" className="block w-full rounded-xl border border-cyan-300 bg-cyan-50 px-5 py-3 text-center font-semibold text-cyan-800">Try free sample cards</a>
+            <a href="#" className="block w-full rounded-xl bg-ink px-5 py-3 text-center font-semibold text-white">Download App to Unlock</a>
+            <a href="#" className="block w-full rounded-xl border border-slate-300 bg-white px-5 py-3 text-center font-semibold">Email me this deck link</a>
+            <a href="#" className="block w-full rounded-xl border border-emerald-300 bg-emerald-50 px-5 py-3 text-center font-semibold text-emerald-700">Try free sample cards</a>
           </div>
         </div>
       </div>
